@@ -18,7 +18,7 @@ Personal portfolio for **Tran Minh Quan**, a Full-stack Developer. The site pres
 
 - The primary domain is `https://quantm.is-a.dev`. `src/lib/site-metadata.ts` shares this URL between page metadata, sitemap, and robots.
 - All 8 pages (home, About, Contact, Projects, and four project case studies) have their own English title, description, canonical URL, and Open Graph URL. Project metadata uses the existing project title and English summary; unknown slugs return 404.
-- Open Graph and Twitter use the shared 1200×630 image at `/opengraph-image`, with absolute image URLs on the primary domain. It keeps the existing dark layout and lime accent, using the same circular avatar crop as the favicon, sourced from the 180×180 PNG.
+- Open Graph and Twitter use the shared 1200×630 image at `/opengraph-image`, with absolute image URLs on the primary domain. It uses the home hero portrait with a centered crop and no text overlay so square thumbnails keep the face visible.
 - Next.js metadata routes serve `/sitemap.xml` and `/robots.txt`. The sitemap includes the four main pages and reads project slugs from `src/lib/portfolio-data.ts`; robots allows indexing and points to the primary-domain sitemap.
 - The initial HTML and metadata are English. The English/Vietnamese interface preference stays in local storage (`portfolio-language`), with no separate language URLs.
 - The Vercel address remains accessible. Canonical metadata identifies the primary domain; this change does not configure hosting redirects.

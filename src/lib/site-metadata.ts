@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { heroPortrait } from "@/lib/portfolio-media";
 
 export const siteUrl = "https://quantm.is-a.dev";
 
-const sharingImage = {
-  url: `${siteUrl}/opengraph-image`,
+export const sharingImage = {
+  url: `${siteUrl}/opengraph-image?v=${encodeURIComponent(heroPortrait)}`,
   width: 1200,
   height: 630,
-  alt: "Tran Minh Quan — Full Stack Developer",
+  alt: "Trần Minh Quân",
 };
 
 export function pageMetadata(title: string, description: string, path: string): Metadata {
