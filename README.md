@@ -1,6 +1,6 @@
 # Tran Minh Quan — Portfolio
 
-Personal portfolio for **Tran Minh Quan**, a Full-stack Developer. The site presents selected professional work, experience, technical toolkit, and contact paths in a focused case-study format.
+Personal portfolio for **Tran Minh Quan**, a Full-Stack Software Engineer who builds, tests and releases web, iOS and Android apps.
 
 **Live site:** [quantm.is-a.dev](https://quantm.is-a.dev)
 **GitHub:** [@micharel09](https://github.com/micharel09)

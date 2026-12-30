@@ -76,7 +76,7 @@ export function useSiteScrollMotion(root: RefObject<HTMLDivElement | null>, lang
   }, [root, language]);
 }
 
-export function NameTicker() {
+export function NameTicker({ heading }: { heading: string }) {
   const ref = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     const media = gsap.matchMedia();
@@ -93,5 +93,5 @@ export function NameTicker() {
     });
     return () => media.revert();
   }, []);
-  return <div ref={ref} className="name-ticker"><h1 className="sr-only">Trần Minh Quân — Full-stack Developer</h1><div className="name-track" aria-hidden="true"><span>Trần Minh Quân — </span><span>Trần Minh Quân — </span></div></div>;
+  return <div ref={ref} className="name-ticker"><h1 className="sr-only">{heading}</h1><div className="name-track" aria-hidden="true"><span>Trần Minh Quân — </span><span>Trần Minh Quân — </span></div></div>;
 }

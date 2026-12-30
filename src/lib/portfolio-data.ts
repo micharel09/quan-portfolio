@@ -116,15 +116,24 @@ export const projects: Project[] = [
   },
 ];
 
+const roleLines = {
+  en: ["Full-Stack", "Software Engineer"],
+  vi: ["Kỹ sư phần mềm", "full-stack"],
+} as const;
+
+const role = { en: roleLines.en.join(" "), vi: roleLines.vi.join(" ") };
+const overview = {
+  en: "I build, test and release web, iOS and Android apps.",
+  vi: "Mình phát triển, kiểm thử và phát hành ứng dụng cho web, iOS và Android.",
+};
+
 export const copy = {
   nav: { en: ["Home", "Projects", "About", "Contact"], vi: ["Trang chủ", "Dự án", "Giới thiệu", "Liên hệ"] },
   hero: {
-    eyebrow: { en: "Full-stack developer · Ho Chi Minh City", vi: "Lập trình viên full-stack · TP. Hồ Chí Minh" },
-    title: { en: "Building software that works in the real world.", vi: "Xây phần mềm vận hành tốt ngoài đời thực." },
-    body: {
-      en: "I build backend APIs, web interfaces, and mobile apps, connecting practical product workflows with data, AI, and delivery.",
-      vi: "Mình xây backend API, giao diện web và ứng dụng mobile, kết nối luồng sản phẩm thực tế với dữ liệu, AI và triển khai.",
-    },
+    roleLines,
+    heading: { en: `Trần Minh Quân — ${role.en}`, vi: `Trần Minh Quân — ${role.vi}` },
+    title: { en: "Web and mobile apps.", vi: "Ứng dụng web và di động." },
+    body: overview,
   },
   action: {
     work: { en: "View selected work", vi: "Xem dự án nổi bật" },
@@ -135,13 +144,13 @@ export const copy = {
   section: {
     selected: { en: "Selected work.", vi: "Dự án nổi bật." },
     experience: { en: "Experience", vi: "Kinh nghiệm" },
-    about: { en: "I build reliable systems.", vi: "Mình xây những hệ thống đáng tin cậy." },
+    about: role,
     contact: { en: "Let’s build something useful.", vi: "Cùng làm ra thứ hữu ích." },
   },
   about: {
     body: {
-      en: "I am a full-stack developer working across ASP.NET Core and NestJS APIs, React web interfaces, and Flutter and React Native mobile apps.",
-      vi: "Mình là lập trình viên full-stack, làm từ API ASP.NET Core và NestJS, giao diện web React đến ứng dụng Flutter và React Native.",
+      en: `${overview.en} At Fly Talent Bridge, I built a chat feature that lets users discuss bookings on the web or in the mobile app.`,
+      vi: `${overview.vi} Tại Fly Talent Bridge, mình xây dựng tính năng trò chuyện để người dùng trao đổi về việc đặt lịch trên web hoặc trong ứng dụng di động.`,
     },
   },
   labels: {
@@ -157,10 +166,11 @@ export const copy = {
 } as const;
 
 export const experience = [
-  { period: "Mar 2026 — Jul 2026", title: { en: "Software Development Intern", vi: "Thực tập sinh phát triển phần mềm" }, company: "ITD Solutions" },
-  { period: "Aug 2025 — Feb 2026", title: { en: "Full Stack Developer Intern", vi: "Thực tập sinh Full Stack Developer" }, company: "FPT Telecom" },
-  { period: "Nov 2023 — May 2024", title: { en: "Backend Developer Intern", vi: "Thực tập sinh phát triển backend" }, company: "FPT Software" },
-  { period: "2021 — 2025", title: { en: "Bachelor of Software Engineering", vi: "Cử nhân Kỹ thuật Phần mềm" }, company: "FPT University, HCMC" },
+  { period: { en: "Jul 2026 — Present", vi: "07/2026 — Hiện tại" }, title: { en: "IT Staff (Full-Stack Web & Mobile Development)", vi: "Nhân viên IT (Phát triển web và ứng dụng di động full-stack)" }, company: "Fly Talent Bridge" },
+  { period: { en: "Mar 2026 — Jun 2026", vi: "03/2026 — 06/2026" }, title: { en: "Software Development Intern", vi: "Thực tập sinh phát triển phần mềm" }, company: "ITD Solutions" },
+  { period: { en: "Aug 2025 — Feb 2026", vi: "08/2025 — 02/2026" }, title: { en: "Full-Stack Developer", vi: "Lập trình viên full-stack" }, company: "FPT Telecom" },
+  { period: { en: "Nov 2023 — May 2024", vi: "11/2023 — 05/2024" }, title: { en: "Backend Developer Intern", vi: "Thực tập sinh phát triển backend" }, company: "FPT Software" },
+  { period: { en: "2021 — 2025", vi: "2021 — 2025" }, title: { en: "Bachelor of Software Engineering", vi: "Cử nhân Kỹ thuật Phần mềm" }, company: "FPT University, HCMC" },
 ];
 
 export const capabilities = [
