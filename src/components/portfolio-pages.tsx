@@ -25,7 +25,7 @@ export function About({ language }: { language: Language }) {
     </div></section>
     <section className="about-experience-section section-space"><div className="wide-container about-content-split">
       <h2><RevealText>{copy.section.experience[language]}</RevealText></h2>
-      <div className="about-experience-list">{experience.map((item) => <article key={item.company}><p className="about-small-label">{item.period}</p><h3>{item.title[language]}</h3><p>{item.company}</p></article>)}</div>
+      <div className="about-experience-list">{experience.map((item) => <article key={item.company}><p className="about-small-label">{item.period[language]}</p><h3>{item.title[language]}</h3><p>{item.company}</p></article>)}</div>
     </div></section>
     <section className="about-learning-section section-space"><div className="wide-container about-content-split">
       <h2><RevealText>{copy.labels.technology[language]}</RevealText></h2>
@@ -53,7 +53,7 @@ export function Contact({ language }: { language: Language }) {
       <div className="contact-primary" data-once>
         <div className="contact-action-list">{contacts.map((item, index) => <a key={item.label} href={item.href} download={item.download} target={item.href.startsWith("https:") ? "_blank" : undefined} rel={item.href.startsWith("https:") ? "noreferrer" : undefined}><span className="contact-action-number">0{index + 1}</span><span className="contact-action-content"><span className="contact-action-label">{item.label}</span><span className="contact-action-value">{item.value}</span></span><Arrow /></a>)}</div>
       </div>
-      <aside className="contact-details" data-once><div><h2>{language === "en" ? "Contact details" : "Thông tin liên hệ"}</h2><a href={`mailto:${email}`}>{email}</a><a href={cv} download>{copy.action.cv[language]}</a></div><div><h2>{language === "en" ? "Details" : "Thông tin"}</h2><p>Trần Minh Quân</p><p>Full-stack Developer</p><p>{language === "en" ? "Ho Chi Minh City, Vietnam" : "TP. Hồ Chí Minh, Việt Nam"}</p></div><div className="contact-aside-socials"><h2>{copy.labels.socials[language]}</h2><Socials /></div></aside>
+      <aside className="contact-details" data-once><div><h2>{language === "en" ? "Contact details" : "Thông tin liên hệ"}</h2><a href={`mailto:${email}`}>{email}</a><a href={cv} download>{copy.action.cv[language]}</a></div><div><h2>{language === "en" ? "Details" : "Thông tin"}</h2><p>Trần Minh Quân</p><p>{copy.section.about[language]}</p><p>{language === "en" ? "Ho Chi Minh City, Vietnam" : "TP. Hồ Chí Minh, Việt Nam"}</p></div><div className="contact-aside-socials"><h2>{copy.labels.socials[language]}</h2><Socials /></div></aside>
     </div>
   </div></section>;
 }

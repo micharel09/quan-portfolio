@@ -54,8 +54,8 @@ function Hero({ language }: { language: Language }) {
     <div className="hero-image-entry" data-once><div className="hero-image-parallax" data-parallax data-speed="-3" data-position="top"><Image className="hero-portrait" src={heroPortrait} alt="Trần Minh Quân" fill priority quality={90} sizes="(max-width: 720px) max(100vw, 206svh), max(100vw, 225svh)" /></div></div>
     <div className="hero-shade" />
     <div className="location-pill" data-once><span>{language === "en" ? <>Located in<br />Ho Chi Minh City</> : <>Sinh sống tại<br />TP. Hồ Chí Minh</>}</span><Globe /></div>
-    <div className="hero-role" data-once><Arrow down /><p>Full-stack<br />Developer</p></div>
-    <div className="hero-name-entry" data-once><div className="hero-name-parallax" data-parallax data-speed="4" data-position="top" data-direction="horizontal"><NameTicker /></div></div>
+    <div className="hero-role" data-once><Arrow down /><p>{copy.hero.roleLines[language][0]}<br />{copy.hero.roleLines[language][1]}</p></div>
+    <div className="hero-name-entry" data-once><div className="hero-name-parallax" data-parallax data-speed="4" data-position="top" data-direction="horizontal"><NameTicker heading={copy.hero.heading[language]} /></div></div>
   </section>;
 }
 
